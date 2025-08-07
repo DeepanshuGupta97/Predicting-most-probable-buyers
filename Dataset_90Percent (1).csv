@@ -1,0 +1,1000 @@
+ID,DemAffl,DemAge,DemClusterGroup,DemGender,DemReg,DemTVReg,LoyalClass,LoyalSpend,LoyalTime
+140,10,76,C,U,Midlands,Wales & West,Gold,16000,4
+620,4,49,D,U,Midlands,Wales & West,Gold,6000,5
+868,5,70,D,F,Midlands,Wales & West,Silver,0.02,8
+1120,10,65,F,M,Midlands,Midlands,Tin,0.01,7
+2313,11,68,A,F,Midlands,Midlands,Tin,0.01,8
+2771,9,72,D,U,North,N West,Platinum,20759.81,3
+3131,11,74,A,F,Midlands,East,Tin,0.01,8
+3328,13,62,D,M,North,N East,Tin,0.01,5
+4529,10,62,F,M,Midlands,East,Silver,2038.76,3
+5886,14,43,F,F,,,Gold,6000,1
+7420,7,60,F,F,North,N East,Gold,11000,2
+9814,5,,C,M,South East,London,Silver,5000,1
+10006,9,51,F,F,Midlands,Midlands,Silver,300,11
+10219,6,64,C,F,South East,S & S East,Tin,0.01,9
+10812,16,37,C,F,South East,London,Tin,0.01,4
+11207,8,54,D,M,Midlands,Midlands,Silver,1420,1
+11932,5,70,B,F,Midlands,Midlands,Gold,6104.66,8
+14656,,42,C,F,Midlands,East,Tin,0.01,5
+15350,7,,E,F,Scottish,C Scotland,Tin,0.01,5
+17302,7,49,D,,South East,London,Tin,0.01,7
+19496,9,66,F,F,Midlands,Midlands,Silver,500,12
+19763,9,74,B,F,Midlands,Wales & West,Gold,6000,2
+20478,6,70,E,,Midlands,East,Gold,16000,2
+20761,7,66,D,M,South East,S & S East,Silver,1000,5
+23124,6,46,D,F,South East,London,Tin,0.01,8
+24554,10,39,,M,Midlands,Ulster,Tin,0.01,5
+24880,7,75,B,M,Midlands,East,Silver,4000,7
+26387,,72,,F,Midlands,Ulster,Silver,1250,23
+27715,7,43,F,M,North,N West,Tin,0.01,5
+29173,7,62,C,F,Midlands,Wales & West,Gold,20000,4
+29440,8,37,B,M,South West,S West,Silver,1000,9
+30600,9,49,F,F,South East,London,Tin,0.01,8
+30937,8,79,D,,North,N East,Gold,6000,1
+39330,,,F,M,Midlands,East,Tin,0.01,4
+41092,3,50,D,F,Midlands,East,Gold,9800,3
+41475,,66,D,M,South East,London,Tin,0.01,11
+42439,15,35,C,F,Midlands,Wales & West,Silver,1630,5
+45799,10,71,B,F,Midlands,Wales & West,Silver,1500,5
+46906,7,44,F,F,North,N West,Silver,1000,1
+50237,8,42,B,M,North,N East,Tin,0.01,5
+51950,9,68,B,F,South West,S West,Gold,6053.25,5
+54496,9,31,D,F,North,Yorkshire,Tin,0.01,4
+56073,8,70,B,F,South East,London,Gold,19053.82,15
+57002,7,72,E,F,North,N East,Platinum,20526.96,3
+57622,12,41,,M,Midlands,East,Tin,0.01,9
+59056,9,37,F,F,North,N East,Gold,6000,1
+59862,8,58,C,F,North,N West,Gold,10053.35,7
+63002,7,47,D,F,South East,London,Silver,0.02,5
+63983,8,71,E,M,Midlands,East,Silver,1000,6
+71986,8,62,D,F,Midlands,Midlands,Silver,1000,5
+72559,15,72,E,U,Midlands,Midlands,Gold,6340.26,12
+73148,8,39,E,F,Midlands,Midlands,Silver,2241.36,4
+75205,6,76,D,M,Midlands,Wales & West,Gold,12000,19
+75469,7,61,B,F,Scottish,Border,Gold,6000,11
+80322,6,53,D,,Midlands,Midlands,Tin,0.01,5
+80608,8,60,C,M,North,Yorkshire,Silver,60,11
+82678,15,42,F,F,South East,London,Tin,0.01,5
+83852,13,,A,F,South East,London,Silver,5000,4
+84573,10,57,E,F,Midlands,Midlands,Silver,50,11
+87750,6,45,F,M,Midlands,Midlands,Tin,0.01,4
+89796,11,75,B,F,Midlands,East,Silver,3052.66,8
+91588,8,37,E,F,North,Yorkshire,Tin,0.01,5
+93564,13,61,E,U,South West,S West,Silver,3000,8
+95036,12,61,B,F,,,Silver,1020,9
+95982,19,39,A,F,North,Yorkshire,Tin,0.01,8
+97802,7,55,,M,Midlands,Ulster,Silver,2000,1
+102385,8,57,B,M,Scottish,C Scotland,Gold,9000,9
+103225,13,18,C,F,South East,S & S East,Gold,6000,1
+108413,5,56,A,U,North,N West,Silver,3000,8
+109819,9,50,D,F,North,N East,Gold,20000,4
+113743,,54,F,F,North,N West,Silver,2000,2
+117498,11,67,B,U,North,N East,Platinum,22000,8
+118397,7,78,E,F,Midlands,Midlands,Silver,2000,24
+121312,5,61,C,F,Midlands,Midlands,Tin,0.01,5
+121495,5,45,B,,South East,London,Silver,600,11
+124710,11,66,A,F,South East,London,Silver,2000,5
+126098,2,51,C,U,North,Yorkshire,Gold,10000,5
+126586,3,,C,F,Midlands,Midlands,Gold,15000,1
+127892,10,60,B,,North,N West,Silver,1020,9
+129283,9,48,C,M,Midlands,East,Silver,3000,2
+129410,8,53,C,F,South East,S & S East,Silver,100,1
+134872,10,72,E,U,Midlands,Midlands,Gold,12000,8
+140597,9,68,E,F,South East,London,Tin,0.01,7
+144649,8,47,A,F,Scottish,N Scot,Tin,0.01,5
+145157,11,39,E,F,South East,London,Silver,2800,1
+146730,12,72,A,F,South East,London,Tin,0.01,8
+148415,10,67,E,M,South East,London,Gold,6000,4
+148849,9,60,C,F,South East,London,Tin,0.01,8
+151432,6,,D,M,North,Yorkshire,Gold,9000,3
+154040,11,52,F,M,North,N West,Tin,0.01,9
+156515,7,55,D,F,Midlands,Midlands,Tin,0.01,8
+158216,14,65,,M,South East,S & S East,Gold,6053.35,6
+159522,13,41,B,M,South East,London,Tin,0.01,7
+162485,16,34,D,F,Midlands,East,Silver,3000,3
+165808,6,40,D,F,North,N West,Silver,1500,7
+168394,9,35,F,F,South East,London,Tin,0.01,4
+170127,7,50,B,M,North,Yorkshire,Silver,5000,10
+181498,6,62,A,,North,N West,Silver,3000,29
+191396,7,,F,M,North,Yorkshire,Tin,0.01,10
+192791,9,60,C,M,Midlands,East,Gold,8100,5
+197440,8,49,B,F,North,N West,Gold,7600,4
+202878,6,57,F,M,Midlands,Midlands,Silver,2000,8
+203289,7,52,F,U,Midlands,Midlands,Platinum,23053.35,6
+206032,6,75,F,M,Scottish,C Scotland,Gold,10000,17
+209732,15,55,E,,Midlands,Midlands,Gold,10000,6
+213241,5,57,F,F,,,Gold,12000,1
+215554,8,52,C,F,North,N West,Silver,2500,6
+217158,12,74,A,F,Midlands,East,Gold,6000,5
+223182,9,79,D,F,South East,London,Silver,5000,5
+234540,6,48,D,,North,Yorkshire,Silver,420,4
+239844,11,60,E,,South East,London,Tin,0.01,8
+243051,3,38,F,F,North,N West,Silver,50,9
+248258,9,58,B,F,North,N West,Silver,5000,5
+249335,4,52,D,M,Midlands,Wales & West,Silver,1800,4
+252646,3,45,F,F,North,Yorkshire,Silver,100.01,9
+253839,9,42,F,F,North,N West,Silver,2000,4
+256366,10,40,F,U,Midlands,Midlands,Silver,50,10
+259802,5,55,D,,Midlands,Midlands,Gold,10100,8
+262684,8,77,C,,Midlands,Midlands,Gold,6000,3
+263419,11,27,C,F,South East,London,Tin,0.01,7
+267236,4,60,E,F,North,N West,Tin,0.01,8
+270962,7,58,A,U,South East,London,Silver,2500,5
+271101,7,54,B,,Midlands,Midlands,Tin,0.01,
+274623,7,42,D,M,North,N West,Tin,0.01,4
+275700,10,36,F,F,,,Silver,1000,9
+276871,6,,E,F,South East,London,Gold,5500,1
+277010,4,57,D,F,South East,London,Tin,0.01,5
+278661,10,72,C,F,Midlands,Midlands,Gold,11105.32,8
+280895,10,,C,F,Midlands,East,Tin,0.01,6
+282057,7,37,F,F,North,N West,Tin,0.01,5
+285846,9,76,F,F,Midlands,East,Silver,2000,8
+287628,6,45,D,F,North,N West,Tin,0.01,5
+288748,14,,C,F,South East,S & S East,Gold,10000,8
+290890,,51,F,M,South East,London,Silver,0.02,9
+293083,15,61,B,,South East,S & S East,Silver,500,2
+293555,12,61,B,F,Scottish,N Scot,Silver,4000,1
+295620,9,47,,M,Midlands,Ulster,Tin,0.01,5
+297194,8,52,F,U,Midlands,East,Tin,0.01,8
+300845,8,40,E,U,Midlands,Midlands,Silver,1000,1
+301175,5,56,D,F,Midlands,Midlands,Tin,0.01,9
+301981,8,51,F,F,North,N West,Gold,9000.01,8
+310786,9,50,C,F,South East,London,Gold,12000,2
+312169,4,46,E,,North,N West,Tin,0.01,5
+312762,8,41,B,F,South East,S & S East,Silver,1675,7
+315559,8,60,B,M,South East,London,Silver,100.01,8
+315788,10,70,B,F,South East,S & S East,Silver,2250,8
+316350,9,50,D,F,South East,London,Tin,0.01,9
+317640,15,37,F,F,Midlands,Midlands,Tin,0.01,8
+317950,9,74,C,F,South East,London,Silver,3000,5
+318922,8,61,E,,South West,S West,Silver,1200,6
+323039,8,49,A,,North,N West,Silver,4000,3
+324469,7,,D,F,South East,S & S East,Tin,0.01,8
+331341,9,53,B,M,Scottish,C Scotland,Gold,6000,4
+332658,4,,D,F,Midlands,Midlands,Tin,0.01,5
+335606,,59,E,U,Scottish,Border,Silver,2500,7
+340146,7,63,B,,North,N West,Tin,0.01,5
+342033,7,51,D,F,North,N West,Silver,3026.67,10
+343102,5,62,D,F,North,N West,Platinum,56053.35,7
+345474,3,46,C,F,South East,S & S East,Silver,0.1,10
+345865,10,39,E,M,North,Yorkshire,Gold,7500,2
+346225,6,53,E,M,South East,S & S East,Silver,3000,6
+346403,10,,D,,Midlands,Midlands,Tin,0.01,5
+347086,7,48,C,F,South East,London,Silver,5000,4
+347531,7,62,B,F,South East,S & S East,Gold,12808.95,11
+349291,9,26,B,M,South East,London,Silver,4000,1
+349739,7,,E,F,North,N East,Silver,2500,5
+351482,6,43,E,F,South West,S West,Gold,6000,2
+356425,7,78,E,F,Midlands,Midlands,Gold,6000,5
+356719,3,67,C,F,Midlands,East,Gold,12049.25,3
+357898,2,45,D,F,North,N West,Tin,0.01,5
+358649,10,60,D,,Scottish,C Scotland,Tin,0.01,5
+359955,13,68,E,F,South East,London,Gold,7500,6
+361283,14,74,A,U,South East,S & S East,Platinum,20245.89,3
+362468,5,53,D,M,Midlands,Midlands,Tin,0.01,8
+369225,5,51,C,M,Scottish,C Scotland,Silver,420,8
+369780,9,,A,F,South East,S & S East,Platinum,25000,1
+370398,6,51,F,F,South East,S & S East,Silver,200,1
+370622,5,51,A,U,South East,S & S East,Silver,200,2
+371475,11,36,C,M,South East,London,Tin,0.01,4
+374644,8,63,F,F,Midlands,Wales & West,Gold,6000,2
+375330,8,69,C,F,South East,S & S East,Silver,500,9
+376078,11,40,D,F,Midlands,Midlands,Tin,0.01,5
+380113,4,46,E,F,Midlands,Wales & West,Silver,2165.75,11
+393347,,46,D,M,South East,S & S East,Tin,0.01,8
+396192,8,46,A,F,South East,S & S East,Silver,2245,11
+397407,9,38,D,F,North,N West,Tin,0.01,5
+397660,4,67,F,M,North,N West,Gold,11000,5
+400297,11,73,F,U,North,Yorkshire,Platinum,26000,4
+403768,5,53,B,F,Scottish,Border,Gold,9000,8
+407364,6,55,E,F,Midlands,Midlands,Silver,5000,4
+408964,9,54,A,F,South East,London,Silver,3000,8
+414832,6,45,F,M,South East,London,Tin,0.01,5
+418943,10,39,C,M,,,Tin,0.01,4
+421979,5,58,E,F,North,N West,Silver,420,4
+423211,8,33,D,F,North,N East,Tin,0.01,5
+434671,11,35,D,M,South East,London,Tin,0.01,8
+435961,4,71,A,M,North,Yorkshire,Gold,6000,12
+439088,10,55,B,M,Scottish,Border,Tin,0.01,4
+442542,,57,D,M,South West,S West,Silver,480,11
+454702,13,53,B,M,South East,London,Gold,6871.12,5
+462705,9,58,E,F,South East,London,Silver,1500,19
+467812,13,43,C,M,North,Yorkshire,Tin,0.01,5
+473596,8,47,D,F,South East,London,Tin,0.01,5
+479403,4,74,C,M,South East,S & S East,Gold,6000,2
+481572,10,49,E,M,North,N East,Silver,5000,1
+486701,9,58,D,F,South East,S & S East,Silver,3000,9
+492566,8,56,D,F,Midlands,Midlands,Tin,0.01,8
+498300,5,47,B,F,South East,S & S East,Gold,6000,1
+500100,14,30,F,F,Midlands,Midlands,Silver,100,1
+502316,3,68,D,F,South East,S & S East,Platinum,50000,4
+503053,8,45,D,F,North,N West,Silver,1000,4
+518069,7,71,A,F,South East,London,Gold,12000,6
+523259,10,65,D,F,South East,S & S East,Gold,9053.35,8
+528102,10,74,C,F,South East,London,Gold,19000,5
+530042,10,43,D,F,North,N West,Tin,0.01,5
+532479,11,44,E,F,South West,S West,Silver,500,9
+543004,9,65,F,U,South East,London,Silver,3000,5
+543683,7,46,D,M,South East,S & S East,Gold,17409.76,12
+553115,8,29,F,F,Midlands,Midlands,Silver,2000,12
+580287,7,53,C,F,Midlands,Wales & West,Tin,0.01,5
+588784,9,64,E,M,Midlands,Midlands,Silver,1000,12
+595233,10,49,D,M,South East,S & S East,Silver,3000,5
+598453,17,59,F,F,South East,London,Gold,12000,8
+600504,8,37,F,F,North,N West,Tin,0.01,5
+601969,5,60,B,,South East,London,Gold,10000,2
+602906,10,64,F,,North,Yorkshire,Tin,0.01,4
+604011,3,,C,F,North,N West,Silver,5000,4
+606316,15,51,C,F,South East,London,Silver,3000,8
+607118,8,47,,F,Midlands,Midlands,Tin,0.01,5
+607444,18,51,B,F,Midlands,Wales & West,Silver,3000,3
+608378,5,58,D,F,Scottish,C Scotland,Silver,3050,11
+610283,9,46,A,M,South East,London,Tin,0.01,9
+611662,5,48,D,U,South East,London,Tin,0.01,5
+618284,15,,E,F,Midlands,East,Silver,0.02,
+621358,4,61,C,F,Midlands,Midlands,Gold,6000,1
+630888,9,38,C,F,Midlands,Midlands,Tin,0.01,5
+633380,7,68,E,M,South East,S & S East,Gold,15000.01,6
+633542,12,76,F,F,Midlands,Wales & West,Gold,6000,2
+641022,4,56,D,F,North,Yorkshire,Tin,0.01,8
+642568,8,73,A,M,North,N East,Silver,360,1
+649007,8,37,D,F,Midlands,Midlands,Tin,0.01,9
+653500,,32,C,F,Midlands,Midlands,Silver,2500,1
+663603,11,74,A,F,South East,London,Silver,3350,4
+666238,9,65,D,M,North,Yorkshire,Gold,6107.64,
+667692,5,60,E,F,Midlands,Midlands,Silver,5000,2
+669067,10,35,D,F,Scottish,C Scotland,Silver,1500,4
+672785,6,46,C,F,Scottish,N Scot,Gold,6544.99,1
+674885,3,46,E,F,South East,London,Gold,6000,5
+682144,5,70,E,F,South East,London,Platinum,21684.94,0
+691178,9,37,,M,Midlands,Ulster,Gold,10000,11
+693847,4,46,B,U,South East,S & S East,Gold,6000,3
+708569,3,68,E,U,Scottish,C Scotland,Silver,4000,18
+711616,10,,B,U,Midlands,Midlands,Platinum,50000,4
+714054,11,,D,U,Midlands,Wales & West,Silver,5000,5
+723185,12,49,E,F,South East,London,Silver,3000,3
+734446,4,63,E,F,Midlands,Midlands,Silver,3026.67,7
+741779,4,62,B,U,Midlands,Midlands,Silver,5000,5
+742880,5,,E,F,South East,S & S East,Gold,10000,7
+745421,5,62,D,,Midlands,East,Silver,0.02,8
+749044,5,74,C,U,North,N East,Gold,6000,1
+750840,5,52,,F,South East,S & S East,Tin,0.01,5
+755931,,42,B,F,North,N West,Tin,0.01,4
+760641,8,74,D,,Midlands,Midlands,Gold,6000,17
+764876,7,43,D,F,South East,S & S East,Tin,0.01,5
+770264,8,64,C,F,South East,London,Gold,12000,2
+775258,12,31,E,F,North,N West,Silver,1100,9
+778176,11,41,D,F,North,N East,Silver,1000,5
+779199,9,45,F,F,Midlands,Wales & West,Tin,0.01,8
+794872,8,67,C,,South East,London,Gold,10000.01,2
+795267,17,,A,F,South East,London,Silver,1000,13
+796026,9,40,C,F,South East,London,Tin,0.01,5
+802069,7,70,B,F,South East,S & S East,Gold,12000,2
+804061,20,,C,F,South East,S & S East,Silver,480,1
+806994,6,56,F,,Midlands,Midlands,Tin,0.01,5
+807877,,,B,F,South East,London,Gold,8053.35,1
+811831,15,32,F,,North,Yorkshire,Tin,0.01,5
+819301,10,51,,M,Midlands,Ulster,Silver,1000,6
+823066,8,65,B,,South East,London,Silver,50,7
+823961,8,52,F,F,Midlands,Wales & West,Gold,6000,2
+826758,8,,C,F,Scottish,C Scotland,Gold,6000,2
+827614,6,38,E,F,South East,S & S East,Tin,0.01,9
+830380,8,43,D,F,South East,London,Silver,50,10
+835404,7,37,E,M,North,N West,Tin,0.01,5
+836222,7,42,C,M,Scottish,N Scot,Tin,0.01,5
+841013,4,22,A,U,Midlands,Midlands,Gold,6000,3
+842486,8,31,E,U,Midlands,East,Tin,0.01,8
+848085,15,33,B,F,North,N West,Silver,0.02,7
+851396,9,,F,M,South East,London,Silver,600,7
+853291,8,31,F,,Midlands,Midlands,Silver,5000,1
+856916,8,54,D,M,Scottish,C Scotland,Gold,12000,8
+861820,5,54,C,F,South East,S & S East,Silver,1000,2
+870307,9,53,B,M,North,Yorkshire,Gold,6000,3
+871095,16,37,F,F,North,Yorkshire,Tin,0.01,5
+875694,8,63,D,,South West,S West,Gold,6000,2
+876623,3,33,,M,North,N West,Tin,0.01,5
+878812,7,65,B,F,South East,London,Tin,0.01,8
+889199,14,39,E,F,Midlands,Midlands,Silver,50,10
+897485,9,42,F,F,Scottish,C Scotland,Gold,6000,2
+899186,6,67,E,M,North,Yorkshire,Silver,3000,8
+903191,11,43,F,F,Midlands,Midlands,Tin,0.01,5
+908584,9,,C,M,North,N West,Gold,6000,6
+909459,8,50,C,F,South East,S & S East,Silver,0.02,9
+910007,5,70,B,,Midlands,Midlands,Gold,12000,5
+918237,13,58,D,F,Midlands,Midlands,Tin,0.01,8
+919551,13,50,,F,,,Tin,0.01,5
+922366,7,78,,F,Midlands,Ulster,Silver,1250,5
+929506,5,79,B,M,Midlands,East,Gold,6000,8
+935530,8,68,A,F,South East,London,Silver,800,8
+943517,9,48,A,F,South East,London,Silver,600,8
+946311,9,,C,M,South East,London,Silver,3000,3
+950033,12,35,F,M,South West,S West,Silver,1500,5
+951897,9,38,D,F,Midlands,East,Tin,0.01,4
+952729,11,42,C,M,North,N West,Gold,6041.13,5
+956155,14,50,C,M,North,N West,Silver,420.01,4
+956635,4,63,C,M,North,N West,Tin,0.01,5
+963194,9,75,C,F,South East,London,Gold,6000,1
+966932,8,50,D,F,South East,London,Silver,50,8
+985295,2,58,D,F,South East,London,Tin,0.01,8
+994332,8,66,,F,Midlands,Ulster,Silver,500,8
+997684,6,54,F,F,South East,London,Silver,50,11
+1002422,7,54,D,F,North,N West,Tin,0.01,5
+1003402,18,38,F,F,South East,London,Tin,0.01,6
+1004301,6,,F,M,Midlands,East,Gold,6000,2
+1008129,8,55,C,M,South East,London,Silver,1000,5
+1009060,8,52,E,M,Scottish,C Scotland,Tin,0.01,4
+1009931,11,59,D,F,Midlands,Midlands,Silver,1500,2
+1011243,6,63,F,M,South West,S West,Silver,1000,2
+1011669,15,47,E,M,North,N West,Tin,0.01,6
+1012509,6,44,F,F,South East,London,Tin,0.01,8
+1013394,7,39,A,F,South East,London,Tin,0.01,7
+1018361,5,72,A,U,Midlands,Midlands,Gold,6000,2
+1022334,8,38,F,M,Midlands,Wales & West,Tin,0.01,5
+1024248,13,72,D,F,South East,S & S East,Tin,0.01,8
+1029592,11,,D,M,South East,London,Tin,0.01,4
+1030302,6,76,F,,Scottish,Border,Silver,3000,8
+1036084,11,50,D,,North,N East,Silver,3000,8
+1040227,7,66,C,F,Midlands,Wales & West,Gold,9000,8
+1040944,6,51,E,,South East,London,Tin,0.01,5
+1041231,7,61,C,,Midlands,Midlands,Gold,6107.64,
+1043773,3,63,C,,Midlands,Midlands,Tin,0.01,8
+1054015,6,78,F,F,South East,London,Gold,7500,5
+1055682,9,55,B,M,Midlands,East,Gold,5672.31,2
+1060228,7,49,F,M,Midlands,Midlands,Gold,10000,3
+1061348,13,70,B,,South East,London,Silver,2884.96,8
+1068601,6,45,D,F,Midlands,Midlands,Tin,0.01,4
+1070037,5,73,F,F,Scottish,C Scotland,Silver,600,32
+1070460,8,71,A,F,South East,London,Platinum,23425,4
+1072773,14,52,D,F,South East,London,Gold,7017.55,5
+1080016,11,52,D,F,Midlands,East,Tin,0.01,
+1083767,9,64,F,F,,,Silver,3000,1
+1084607,9,57,C,F,Midlands,Midlands,Gold,9052.66,7
+1087452,6,,E,F,Midlands,Midlands,Silver,2000,27
+1091085,10,63,D,M,North,N West,Gold,6053.34,4
+1094955,,32,E,F,Midlands,Midlands,Tin,0.01,4
+1097474,20,39,C,M,North,N West,Tin,0.01,8
+1098918,7,35,C,F,Midlands,Midlands,Tin,0.01,4
+1101579,8,58,F,F,Midlands,Wales & West,Silver,1930,9
+1103288,10,40,C,F,Midlands,Midlands,Tin,0.01,4
+1104136,13,,C,M,South East,S & S East,Silver,980,5
+1108646,9,61,A,F,South East,London,Gold,12150,11
+1111434,13,70,C,F,North,N West,Silver,500,11
+1115014,12,,D,F,Midlands,Midlands,Gold,9000,11
+1117629,7,,D,F,Midlands,Midlands,Tin,0.01,8
+1128353,5,70,F,F,North,N West,Silver,3500,5
+1131451,6,60,A,F,Midlands,Wales & West,Gold,10000,4
+1134051,14,77,B,F,South East,S & S East,Silver,4884.25,11
+1135724,10,74,E,F,South East,S & S East,Silver,4500,12
+1136585,7,67,D,F,Midlands,Wales & West,Silver,3000,5
+1137492,7,51,D,M,Midlands,Midlands,Gold,17000,11
+1138235,18,37,C,F,Midlands,Midlands,Silver,50.01,8
+1143662,8,35,F,,North,N West,Gold,5044.46,5
+1150820,5,58,C,F,Scottish,N Scot,Gold,6000,22
+1151037,6,27,D,F,South East,S & S East,Silver,5,7
+1154958,5,72,B,U,South East,London,Platinum,32050,12
+1156179,9,70,D,F,South East,London,Gold,6000,8
+1162020,7,,F,F,Midlands,Wales & West,Tin,0.01,2
+1164910,7,51,E,M,North,N West,Tin,0.01,10
+1176846,9,31,F,F,,,Silver,1064.45,1
+1178520,10,58,F,F,Midlands,Wales & West,Silver,3000.01,8
+1179462,10,73,E,F,Midlands,Wales & West,Tin,0.01,6
+1184199,7,38,F,F,South East,London,Silver,4500,4
+1186671,7,71,A,F,South East,London,Silver,2000,3
+1190369,22,50,C,M,South East,London,Silver,3000,6
+1191357,9,,,U,Midlands,Wales & West,Silver,2000,4
+1192051,6,51,C,F,Midlands,Midlands,Silver,3500,27
+1195654,10,33,D,F,Midlands,Wales & West,Tin,0.01,8
+1196413,6,67,A,U,Midlands,Midlands,Silver,5000,4
+1201212,,78,B,M,South East,S & S East,Silver,3000,8
+1214039,8,64,A,F,South East,London,Gold,20000,4
+1214934,9,50,F,F,South East,London,Silver,5000,4
+1219553,8,76,E,U,North,N West,Gold,6000,15
+1220462,5,41,F,F,South East,London,Gold,6000,3
+1225006,12,50,D,M,Scottish,C Scotland,Tin,0.01,7
+1227807,13,54,A,F,South West,S West,Gold,12078.35,30
+1237713,13,45,B,F,South East,S & S East,Silver,3000,8
+1238604,,72,B,F,South East,London,Silver,50.01,13
+1245880,7,41,F,,North,N West,Tin,0.01,9
+1246933,10,59,B,M,South East,S & S East,Silver,780,2
+1250647,9,68,C,,Midlands,Midlands,Silver,4000,5
+1260758,9,66,D,M,Scottish,C Scotland,Silver,2000,9
+1263749,5,52,B,M,North,Yorkshire,Tin,0.01,11
+1265857,8,73,,M,Midlands,Ulster,Gold,6000,6
+1275305,6,45,F,U,North,N West,Silver,300,9
+1276417,9,48,D,F,South East,S & S East,Tin,0.01,5
+1277200,6,60,B,F,South East,S & S East,Tin,0.01,5
+1285750,,57,B,F,South East,London,Tin,0.01,8
+1287850,11,56,C,F,Midlands,East,Gold,6105.32,7
+1288741,26,31,E,F,Midlands,Midlands,Tin,0.01,4
+1289772,,,D,F,South West,S West,Tin,0.01,4
+1303252,9,55,C,M,South East,London,Tin,0.01,11
+1311360,8,61,C,M,Midlands,Midlands,Silver,3250,6
+1312375,,41,D,F,South East,London,Gold,10000,5
+1314483,9,68,A,M,South East,London,Silver,4250,4
+1317113,14,47,C,F,South East,London,Tin,0.01,8
+1318845,3,70,C,F,Midlands,Wales & West,Silver,3000,11
+1322516,10,40,B,M,South East,London,Silver,1000,13
+1329022,10,57,F,M,Midlands,Midlands,Tin,0.01,4
+1330489,11,54,B,F,Scottish,C Scotland,Silver,360,9
+1334131,2,,B,F,Midlands,Midlands,Silver,3178.9,5
+1338498,9,44,B,F,South East,London,Gold,6053.35,5
+1339389,6,57,D,M,North,Yorkshire,Silver,0.02,8
+1343181,5,,C,,Midlands,Midlands,Silver,50.02,8
+1347810,9,60,D,,Scottish,N Scot,Gold,8000,14
+1348957,13,45,F,F,Scottish,N Scot,Tin,0.01,4
+1349643,9,40,E,F,South East,London,Tin,0.01,6
+1352482,9,22,B,F,North,N West,Silver,1000,3
+1353292,10,73,A,M,South East,London,Silver,5000,27
+1364707,10,44,C,U,South East,S & S East,Tin,0.01,5
+1366874,,65,B,M,South East,London,Silver,1526.91,5
+1372475,5,50,B,M,Midlands,Wales & West,Tin,0.01,4
+1379240,8,76,F,F,South East,S & S East,Silver,1000,3
+1390333,,61,A,M,South East,London,Tin,0.01,5
+1402684,7,52,E,F,South East,London,Tin,0.01,9
+1403478,9,48,D,F,Midlands,Midlands,Gold,6000,2
+1404458,9,47,D,M,Midlands,Midlands,Tin,0.01,4
+1407228,7,57,B,F,,,Silver,2000,1
+1408038,10,61,D,F,North,N West,Silver,3000,3
+1421123,8,55,E,M,South West,S West,Silver,4000,8
+1422944,10,52,F,U,Scottish,C Scotland,Tin,0.01,5
+1425951,,68,F,F,Midlands,Wales & West,Tin,0.01,9
+1438069,5,76,C,F,North,Yorkshire,Gold,6000,3
+1439030,11,47,A,M,Scottish,C Scotland,Silver,1200,11
+1455486,9,66,E,,Midlands,Wales & West,Gold,6000,2
+1467158,12,60,C,F,Midlands,Midlands,Gold,9604.34,4
+1468979,8,49,C,M,South East,S & S East,Tin,0.01,20
+1469819,9,67,D,F,South East,London,Gold,10000,5
+1470698,4,53,C,M,South East,London,Silver,1070,9
+1472623,3,59,,F,Midlands,East,Gold,12000,4
+1487604,8,69,C,M,South East,London,Gold,14400,8
+1488600,7,27,F,F,South East,London,Tin,0.01,4
+1492209,10,63,B,M,South East,London,Silver,3000,7
+1496115,18,41,D,F,North,N East,Tin,0.01,5
+1504347,,36,F,U,Midlands,East,Silver,4035.57,7
+1509918,4,64,D,F,South East,London,Silver,420,9
+1514946,8,45,E,M,South East,London,Gold,6000,2
+1515527,10,46,D,F,South East,S & S East,Tin,0.01,4
+1521950,2,50,B,,North,N East,Tin,0.01,5
+1522744,6,75,E,F,Midlands,Midlands,Tin,0.01,9
+1523775,11,62,B,M,North,Yorkshire,Gold,6000,10
+1524712,13,64,B,M,North,N West,Gold,12000,8
+1529536,,39,C,,South East,London,Silver,3850.36,8
+1533258,11,25,C,F,Midlands,Midlands,Silver,3000,3
+1535226,5,46,C,F,Midlands,Wales & West,Platinum,24878.35,9
+1539132,10,39,E,U,North,N West,Tin,0.01,5
+1540068,6,56,F,F,South East,London,Gold,6000,1
+1543954,6,56,E,U,North,N East,Gold,6000,2
+1544969,6,62,C,M,Scottish,N Scot,Gold,18800,4
+1550918,5,77,F,M,South East,S & S East,Gold,9600,16
+1562843,6,48,C,F,Midlands,Midlands,Tin,0.01,5
+1587250,4,29,C,F,North,N West,Silver,100,7
+1589334,9,63,C,M,Midlands,Wales & West,Tin,0.01,5
+1593706,5,46,D,,Midlands,Wales & West,Silver,480,5
+1598333,9,58,D,U,Midlands,Midlands,Tin,0.01,5
+1611844,12,68,C,F,North,N West,Silver,2000,31
+1613685,10,,E,F,South East,S & S East,Gold,6053.35,6
+1617974,7,36,B,F,South East,London,Silver,3000.01,8
+1620797,17,43,E,F,Midlands,Wales & West,Silver,3026.67,6
+1622692,6,57,D,M,South East,London,Tin,0.01,4
+1623494,8,47,C,,South East,London,Tin,0.01,8
+1625675,6,45,D,F,South East,S & S East,Tin,0.01,10
+1642332,10,64,B,,Midlands,Midlands,Silver,5000,8
+1645110,12,37,B,F,North,Yorkshire,Tin,0.01,5
+1652990,5,57,C,,North,Yorkshire,Silver,4884.25,11
+1657844,6,41,D,,North,Yorkshire,Tin,0.01,5
+1665502,10,44,C,M,Midlands,Wales & West,Silver,500,9
+1670514,9,51,B,F,South East,London,Gold,7053.34,10
+1673556,7,62,F,F,South West,S West,Gold,6000,2
+1681265,18,54,F,F,Midlands,Midlands,Silver,970.92,9
+1691082,7,57,D,M,South East,London,Silver,1500,5
+1692658,7,63,B,M,Midlands,East,Gold,7500,5
+1700464,8,,C,M,North,Yorkshire,Silver,600,8
+1711644,3,51,D,M,North,N West,Tin,0.01,5
+1719211,,44,E,F,North,N West,Silver,500,10
+1731165,11,74,D,M,Midlands,Midlands,Gold,10000.01,8
+1739360,8,56,F,M,South West,S West,Silver,4000,5
+1741195,4,33,F,F,Midlands,Midlands,Tin,0.01,6
+1742434,8,50,B,F,Midlands,Midlands,Silver,4800,5
+1745654,,59,C,F,North,N West,Tin,0.01,5
+1750860,11,67,B,,North,N West,Silver,2400,9
+1762605,7,72,F,M,North,N West,Gold,6000,5
+1763474,5,67,B,,North,N West,Gold,6000,2
+1764616,8,28,F,M,Scottish,C Scotland,Silver,68.22,2
+1765760,9,65,A,F,North,N West,Gold,6053.35,6
+1771388,10,39,C,F,North,N East,Silver,600,1
+1772406,11,59,C,F,South West,S West,Gold,10213.66,5
+1773372,13,61,D,,North,N West,Silver,3000,8
+1779664,11,43,,F,Midlands,Wales & West,Tin,0.01,9
+1780778,10,50,D,M,North,Yorkshire,Tin,0.01,5
+1781979,8,67,C,U,South East,S & S East,Gold,5027,6
+1786164,9,55,A,M,South East,London,Tin,0.01,4
+1794663,12,48,F,F,South East,London,Gold,6053.35,13
+1795708,8,32,F,M,South East,London,Tin,0.01,7
+1798863,13,38,C,F,North,Yorkshire,Tin,0.01,8
+1799983,9,39,F,F,Midlands,Midlands,Silver,2700,4
+1802194,11,44,E,M,Scottish,N Scot,Gold,6000,3
+1803158,5,71,D,,South East,S & S East,Silver,2000,9
+1804170,11,57,D,F,Midlands,Midlands,Gold,9000,6
+1805371,5,34,F,F,Midlands,East,Gold,6000,5
+1815989,11,56,D,F,North,N West,Tin,0.01,6
+1820036,6,69,C,M,Midlands,Midlands,Gold,12105.32,12
+1820974,11,53,A,M,South East,London,Silver,600,7
+1823981,10,33,D,F,North,N East,Tin,0.01,9
+1824880,6,67,C,M,North,Yorkshire,Silver,1200,4
+1833588,8,74,F,F,Scottish,Border,Silver,2000,5
+1856197,4,73,F,F,North,N West,Gold,6500,20
+1857045,16,37,F,F,South East,London,Tin,0.01,8
+1860585,7,60,E,F,South West,S West,Silver,1324.2,10
+1861670,,61,C,F,South East,London,Gold,6000,2
+1868780,9,74,C,F,Midlands,Midlands,Gold,11605.32,12
+1872664,4,49,E,F,Midlands,Midlands,Tin,0.01,
+1873539,8,49,D,F,South East,London,Tin,0.01,8
+1878794,5,58,E,F,South East,London,Platinum,21000,9
+1882015,,36,,M,Midlands,Ulster,Silver,4300,1
+1891499,8,43,B,F,Midlands,Wales & West,Silver,1200,4
+1893505,5,76,C,U,South East,London,Gold,6053.35,7
+1895451,8,78,A,F,Midlands,Midlands,Silver,3000,2
+1896628,4,76,D,F,Midlands,Wales & West,Gold,6000,6
+1897829,15,48,E,F,Midlands,Midlands,Silver,500,9
+1898779,7,68,E,M,North,Yorkshire,Tin,0.01,12
+1901788,7,61,A,M,South East,London,Platinum,28780.41,0
+1902814,10,64,B,M,Scottish,C Scotland,Gold,5100,11
+1907808,7,56,C,,Midlands,Wales & West,Silver,3000,11
+1916432,8,39,E,,South East,London,Silver,5000,1
+1917439,10,62,D,F,North,Yorkshire,Gold,6053.35,5
+1919512,11,35,E,F,Midlands,Wales & West,Silver,600,8
+1936239,8,35,C,F,South East,S & S East,Silver,1000,6
+1938339,8,55,E,M,South East,S & S East,Tin,0.01,8
+1939297,7,47,D,,North,N East,Silver,1200,9
+1941658,6,63,B,M,South East,S & S East,Platinum,30131.68,6
+1943634,7,33,C,F,North,Yorkshire,Tin,0.01,9
+1946366,7,50,F,M,Midlands,Midlands,Silver,4198,1
+1952552,12,57,F,M,Scottish,N Scot,Silver,1000,4
+1953516,8,42,C,U,North,N West,Tin,0.01,5
+1954504,11,45,C,F,Midlands,Midlands,Silver,720,4
+1976389,6,49,F,F,Midlands,East,Silver,920,4
+1978349,9,70,C,M,Scottish,Border,Silver,3000,8
+1979671,6,39,B,F,North,N East,Tin,0.01,7
+1983636,9,37,E,F,Midlands,East,Silver,420,1
+1986597,8,62,A,F,Scottish,C Scotland,Silver,3750,2
+1988824,9,67,B,M,,,Gold,6000,1
+1991744,9,59,B,F,South East,S & S East,Gold,7400,28
+1996495,15,52,D,M,South East,London,Silver,3000,5
+2009935,9,50,D,M,South East,S & S East,Silver,1200,9
+2015668,7,35,C,F,South East,London,Silver,500,1
+2022370,12,39,F,F,Midlands,Wales & West,Tin,0.01,5
+2024128,12,68,E,F,,,Gold,18678.76,3
+2034743,19,38,,F,Midlands,Wales & West,Tin,0.01,9
+2035618,11,32,A,F,Midlands,Midlands,Tin,0.01,5
+2038765,7,30,F,F,North,Yorkshire,Tin,0.01,4
+2044978,10,59,C,F,North,N West,Tin,0.01,10
+2046008,8,53,E,U,South East,London,Gold,6000,1
+2053047,14,53,C,M,North,N West,Silver,480,5
+2056623,12,53,F,F,Midlands,East,Tin,0.01,5
+2063115,13,53,F,F,Midlands,Midlands,Tin,0.01,8
+2069148,7,48,F,M,South West,S West,Tin,0.01,7
+2080303,11,61,C,F,North,N West,Tin,0.01,5
+2088991,,73,U,F,South East,London,Silver,2500,9
+2094428,14,76,F,F,Midlands,Midlands,Silver,500,9
+2095491,11,44,C,F,North,Yorkshire,Tin,0.01,5
+2107996,9,39,A,F,South East,London,Platinum,30649.41,1
+2109565,6,35,F,F,South East,S & S East,Tin,0.01,5
+2115328,11,63,B,F,North,Yorkshire,Gold,19000,12
+2124033,11,62,F,F,Midlands,East,Gold,12000,2
+2125013,9,50,E,F,Scottish,N Scot,Tin,0.01,8
+2138107,12,34,E,F,North,N West,Tin,0.01,4
+2139995,8,69,B,,Scottish,N Scot,Tin,0.01,7
+2161567,9,,A,F,South East,London,Tin,0.01,7
+2176327,22,30,F,F,South East,London,Silver,1750,4
+2180774,10,44,C,F,North,N East,Tin,0.01,8
+2196948,9,79,C,,South East,London,Silver,4000,2
+2200279,7,40,C,M,Midlands,Wales & West,Tin,0.01,4
+2201399,7,43,B,,Midlands,Wales & West,Tin,0.01,
+2206358,11,25,F,F,South East,London,Silver,2400,1
+2219816,5,57,D,M,Midlands,Midlands,Silver,3000,4
+2222930,7,23,A,F,North,N West,Silver,1000,5
+2227312,5,58,A,,North,N East,Tin,0.01,
+2229757,12,,B,F,South East,London,Tin,0.01,5
+2233118,8,57,A,,South East,London,Platinum,25000,1
+2235056,10,35,C,M,South East,London,Tin,0.01,8
+2238446,8,42,F,F,,,Tin,0.01,5
+2242419,12,33,E,F,South East,London,Tin,0.01,8
+2245329,9,46,F,F,South East,London,Silver,5000,2
+2250233,12,,C,F,North,N West,Tin,0.01,4
+2252104,12,43,C,F,South East,London,Tin,0.01,9
+2262231,17,33,C,U,South East,S & S East,Silver,5000,1
+2263890,6,71,F,,Scottish,Border,Gold,12000,2
+2272474,14,35,E,F,Scottish,C Scotland,Tin,0.01,4
+2275317,7,54,C,M,Midlands,Wales & West,Silver,4500,11
+2281147,13,66,D,F,Scottish,N Scot,Silver,2000,5
+2284065,16,37,F,F,South East,S & S East,Tin,0.01,8
+2303191,3,58,A,M,North,N West,Silver,3000,2
+2303523,10,49,A,M,South East,London,Tin,0.01,8
+2327007,8,45,E,,Midlands,Midlands,Tin,0.01,10
+2330202,8,36,D,F,Midlands,Wales & West,Tin,0.01,8
+2331160,,37,D,F,South East,S & S East,Tin,0.01,5
+2332280,4,71,F,,North,N West,Gold,10500,15
+2334992,10,54,B,F,South East,London,Silver,2000,5
+2335131,8,55,F,M,Midlands,East,Tin,0.01,9
+2337916,7,72,C,F,South East,S & S East,Platinum,26053.35,8
+2344521,7,40,F,M,North,N West,Tin,0.01,4
+2345242,3,55,C,F,Midlands,East,Tin,0.01,5
+2350696,5,57,C,U,North,Yorkshire,Silver,5000,4
+2353571,10,63,B,F,North,N West,Tin,0.01,8
+2357844,10,53,D,,Scottish,N Scot,Silver,1500,5
+2360020,14,70,F,M,Midlands,East,Platinum,20294.5,3
+2365723,14,56,F,U,South East,London,Gold,6000,2
+2372991,12,49,,F,Midlands,Ulster,Gold,14000,3
+2373998,12,70,C,M,Midlands,Wales & West,Platinum,29374.72,24
+2384248,3,77,D,F,North,N West,Gold,15053.82,4
+2387123,6,63,A,M,Midlands,Midlands,Gold,18000,13
+2388995,,54,A,F,South East,London,Silver,4884.25,8
+2390949,6,68,A,F,South East,London,Gold,19411.22,5
+2393670,6,,D,F,North,Yorkshire,Silver,1000,3
+2395363,5,48,D,,North,N West,Tin,0.01,5
+2397285,5,68,C,F,North,N East,Silver,1500,9
+2400227,7,49,F,M,Midlands,East,Tin,0.01,5
+2405253,7,73,C,M,North,N East,Silver,2000,4
+2420252,10,59,C,F,South East,London,Gold,6000,2
+2423170,11,67,F,F,Midlands,Midlands,Gold,6000,2
+2428547,10,56,B,F,Midlands,Wales & West,Gold,9000,1
+2428563,7,56,C,F,Midlands,Wales & West,Platinum,20383.7,3
+2433648,,31,E,,South East,London,Tin,0.01,4
+2437015,10,,C,F,South West,S West,Tin,0.01,9
+2443090,9,69,A,F,Scottish,C Scotland,Silver,5000,18
+2444100,8,75,C,M,South East,London,Gold,8000,2
+2445271,13,42,C,M,South East,S & S East,Tin,0.01,5
+2449706,13,42,E,,Midlands,Midlands,Silver,0.02,8
+2452650,6,50,F,M,Midlands,Midlands,Silver,1000,6
+2469219,7,51,D,M,South East,S & S East,Tin,0.01,5
+2488981,12,25,A,F,North,N East,Gold,6000,2
+2502917,10,50,F,F,South West,S West,Silver,3000,8
+2510294,8,36,,F,,,Tin,0.01,9
+2513684,9,64,B,F,Midlands,East,Silver,300,7
+2565641,7,55,E,U,Midlands,Wales & West,Silver,3000,8
+2681226,15,61,B,F,South East,London,Gold,7500,4
+2744937,11,67,F,M,North,N West,Gold,9000,2
+2750171,10,37,B,M,South East,S & S East,Tin,0.01,7
+2752220,9,55,D,F,Scottish,C Scotland,Silver,2000,4
+2759365,10,67,B,F,South East,London,Silver,3000,8
+2760185,8,,C,,South East,S & S East,Silver,5000,4
+2765551,12,43,E,F,Midlands,Midlands,Tin,0.01,5
+2786591,5,45,E,F,South East,London,Gold,19465.7,3
+2789434,9,,C,F,South East,S & S East,Silver,5000,2
+2789647,12,75,E,F,South East,London,Platinum,24106.7,23
+2791471,5,52,D,M,Midlands,Midlands,Silver,100,1
+2792567,10,56,D,U,North,N West,Gold,6000,1
+2804328,,52,B,F,South East,London,Gold,7100,14
+2805332,7,61,D,F,South East,S & S East,Tin,0.01,6
+2838230,7,49,F,,North,N West,Tin,0.01,5
+2840502,8,63,,F,Midlands,Ulster,Gold,7000,6
+2844192,7,69,E,,Midlands,Midlands,Silver,2000,11
+2850850,,51,C,F,South East,London,Silver,1500,9
+2859114,4,42,F,F,North,N East,Tin,0.01,5
+2867451,15,53,E,F,Midlands,East,Gold,6000,3
+2870010,9,,B,M,South East,S & S East,Gold,18000,8
+2870738,,65,A,U,South East,London,Silver,3000,22
+2879999,7,56,B,F,North,N West,Silver,0.02,5
+2882337,2,40,F,M,South East,S & S East,Tin,0.01,5
+2882965,5,35,B,F,South East,S & S East,Tin,0.01,5
+2903679,7,53,A,M,South East,London,Silver,2460.01,8
+2904608,6,35,F,F,South East,London,Tin,0.01,6
+2912872,3,38,D,F,South East,London,Gold,5192.69,5
+2914093,12,64,D,,Midlands,Midlands,Silver,3750,10
+2915928,16,28,F,U,Midlands,Midlands,Tin,0.01,4
+2920077,8,29,C,F,South East,London,Silver,1500,4
+2920816,7,71,B,,South East,S & S East,Silver,1000,4
+2926687,13,43,E,M,North,Yorkshire,Silver,50,11
+2931974,6,70,E,F,South East,S & S East,Silver,1000,9
+2932385,12,65,C,F,South West,S West,Silver,2215.4,4
+2935112,13,57,B,F,South East,London,Tin,0.01,9
+2938871,,54,F,,Midlands,Midlands,Tin,0.01,4
+2949733,9,67,D,,South East,London,Silver,1000,9
+2951029,6,73,,F,Midlands,Wales & West,Silver,600,7
+2956632,3,73,E,U,Midlands,Midlands,Gold,6000,2
+2958864,9,41,E,F,North,Yorkshire,Gold,12000,6
+2960850,11,64,A,F,North,N West,Gold,6000,4
+2963388,7,43,E,F,South East,S & S East,Tin,0.01,5
+2966697,6,32,D,F,South East,London,Silver,3050,10
+2972719,2,58,B,F,Midlands,Midlands,Gold,6550,12
+2981033,6,70,B,F,North,N West,Gold,6000,8
+2981823,16,60,D,M,South East,S & S East,Silver,3000,2
+2985322,11,49,F,M,Midlands,East,Tin,0.01,10
+2988283,9,72,,M,South East,S & S East,Tin,0.01,
+2989123,5,62,D,F,Scottish,C Scotland,Gold,6000,5
+2991403,6,49,E,F,North,N West,Silver,1608,10
+2996030,7,59,F,F,Midlands,Midlands,Silver,5000,4
+2997789,8,53,C,M,Midlands,Midlands,Silver,1000,5
+2997940,9,32,B,M,South East,S & S East,Tin,0.01,5
+2998564,8,37,A,F,South East,London,Tin,0.01,5
+3000567,7,60,B,U,Midlands,Midlands,Gold,12053.34,3
+3003442,20,62,F,F,North,Yorkshire,Silver,1600,4
+3010457,6,32,F,F,North,Yorkshire,Silver,0.02,5
+3012158,11,79,A,F,Midlands,Midlands,Silver,5000,16
+3013030,12,37,E,F,South East,London,Gold,6000.01,5
+3022374,8,62,E,F,South East,London,Gold,13500,5
+3026248,9,,C,M,South East,London,Silver,4000,1
+3027457,8,68,F,F,Midlands,Wales & West,Silver,2200,5
+3028984,9,51,F,F,Midlands,Midlands,Gold,6001.74,4
+3029913,13,39,F,F,Scottish,C Scotland,Silver,1500,2
+3030695,6,55,A,F,Midlands,Midlands,Gold,7000,29
+3035840,3,57,D,F,South East,London,Silver,2500,6
+3037894,12,50,A,F,South East,S & S East,Silver,600,9
+3041514,9,36,E,M,Midlands,Wales & West,Tin,0.01,4
+3045765,,31,D,F,South East,S & S East,Tin,0.01,5
+3051145,7,51,A,M,South East,London,Gold,6000,2
+3051153,7,67,B,M,South East,London,Gold,12000,8
+3053628,13,68,C,M,South East,London,Platinum,20364.36,3
+3054357,12,53,C,,North,N East,Tin,0.01,8
+3066959,4,76,C,,South East,S & S East,Silver,2000,12
+3077632,,,F,F,Midlands,Wales & West,Silver,600,
+3083780,16,47,D,F,South East,S & S East,Silver,2790,8
+3089746,6,52,C,,North,N West,Silver,500,11
+3095320,6,44,B,F,Midlands,Wales & West,Tin,0.01,5
+3104575,9,,A,M,South West,S West,Gold,6000,3
+3108244,7,29,F,M,South East,London,Silver,360,8
+3111806,9,55,E,,Midlands,Midlands,Gold,20000,4
+3113930,6,61,C,M,Midlands,Midlands,Silver,900,4
+3113957,7,69,F,F,North,Yorkshire,Tin,0.01,9
+3116905,8,70,A,F,South East,London,Silver,3000.01,15
+3120082,5,43,F,F,North,N West,Tin,0.01,5
+3124495,6,77,B,F,Midlands,Midlands,Gold,6000,3
+3124762,25,36,E,F,North,N West,Silver,2000,5
+3125157,8,38,B,F,South East,London,Gold,12035.57,6
+3460630,10,66,B,U,South East,London,Gold,6053.35,7
+3461939,15,58,B,M,North,Yorkshire,Silver,100,10
+3463133,13,46,B,,Midlands,Midlands,Silver,420,10
+3464075,7,46,C,F,North,Yorkshire,Tin,0.01,18
+3464423,11,63,B,M,South East,London,Silver,4000,1
+3464601,4,75,B,F,North,N West,Tin,0.01,8
+3464717,7,54,C,F,South East,S & S East,Tin,0.01,7
+3464849,,64,C,F,Scottish,C Scotland,Silver,1000,5
+3465373,15,44,E,F,South East,London,Tin,0.01,4
+3465624,12,65,C,M,North,N West,Gold,12100,10
+3466531,,61,A,M,South East,London,Silver,570,9
+3467155,6,46,D,F,North,Yorkshire,Silver,3000,1
+3467236,8,67,C,F,South East,London,Gold,6000,7
+3467600,,36,C,M,Midlands,Wales & West,Tin,0.01,5
+3467759,7,45,F,F,South East,S & S East,Gold,6000,9
+3467856,5,36,D,M,South East,London,Silver,50.01,8
+3467929,9,27,A,F,South East,London,Gold,10000,3
+3468534,11,59,D,,South East,London,Gold,6000,2
+3469115,8,46,E,M,Midlands,Midlands,Gold,6000,2
+3469689,7,37,C,F,South East,London,Tin,0.01,10
+3469778,6,78,E,F,North,Yorkshire,Gold,6000,21
+3470091,4,79,C,M,South East,S & S East,Silver,2007.95,1
+3470806,7,55,B,F,Scottish,C Scotland,Silver,2000,5
+3470938,6,65,F,,South East,London,Gold,6000,2
+3472132,10,55,C,F,Scottish,C Scotland,Silver,1020,9
+3473589,8,52,E,F,Midlands,East,Silver,3000,5
+3473651,7,,D,,South East,London,Silver,1000,5
+3474275,4,43,C,,South East,London,Tin,0.01,
+3474887,8,75,D,F,Midlands,Midlands,Gold,15000,4
+3474992,6,44,B,F,South East,London,Silver,2000,1
+3476448,10,36,D,F,North,Yorkshire,Silver,1100,4
+3476588,6,64,A,M,South East,London,Silver,3000,14
+3477177,7,47,F,M,North,N West,Tin,0.01,8
+3477231,3,58,D,F,Midlands,Midlands,Gold,19171.95,13
+3477630,9,48,E,M,Midlands,East,Gold,10500,5
+3477681,6,65,D,F,Midlands,Midlands,Silver,3213.27,17
+3478122,8,57,C,,North,N West,Tin,0.01,8
+3478416,,74,B,F,Midlands,Wales & West,Silver,3000,3
+3478521,6,44,C,F,South East,London,Tin,0.01,5
+3478580,5,49,,F,Midlands,Wales & West,Gold,16000,4
+3478645,5,44,E,F,Midlands,East,Silver,1005,8
+3478866,12,38,A,F,South East,London,Gold,15500,5
+3479013,8,46,D,F,North,N West,Tin,0.01,8
+3479102,10,28,E,F,South East,London,Tin,0.01,5
+3479323,7,63,E,M,North,N West,Gold,10000,
+3479463,14,,D,M,North,N West,Platinum,20685.63,3
+3479870,6,73,D,F,South East,London,Gold,9053.35,7
+3480801,2,36,F,,South East,S & S East,Tin,0.01,8
+3481301,5,74,B,F,South East,S & S East,Silver,3000,2
+3481913,6,48,E,M,South East,S & S East,Gold,6053.34,4
+3482677,9,62,C,,Midlands,Midlands,Gold,6000,11
+3483258,12,,A,,Midlands,Midlands,Tin,0.01,5
+3484858,9,44,B,,Midlands,Wales & West,Gold,12000,20
+3484920,11,58,C,F,Midlands,Midlands,Platinum,20406.2,3
+3485013,13,71,D,F,South East,S & S East,Tin,0.01,5
+3485765,7,65,D,U,Midlands,Midlands,Gold,5800,2
+3486265,10,76,B,F,North,Yorkshire,Gold,11800,8
+3486346,10,58,E,F,Midlands,Midlands,Gold,6000,2
+3486400,8,69,F,M,South East,S & S East,Silver,1420,24
+3486583,5,,B,M,South East,London,Silver,4000,1
+3486699,8,72,F,M,Midlands,Wales & West,Gold,7000,4
+3486788,12,33,F,F,North,N West,Silver,500,9
+3486966,6,29,C,M,South East,London,Gold,10000,1
+3487164,10,39,B,F,Scottish,C Scotland,Gold,10000,3
+3487237,8,59,A,,Midlands,Wales & West,Gold,6860,9
+3487415,7,45,E,M,South East,S & S East,Tin,0.01,5
+3488640,9,68,E,F,Midlands,East,Gold,12000,2
+3488705,16,49,C,F,South East,London,Silver,2000,2
+3489051,7,74,B,F,North,N East,Tin,0.01,8
+3491684,14,45,C,M,Midlands,Midlands,Gold,7000,2
+3491781,12,73,F,U,Scottish,C Scotland,Silver,3000,3
+3492184,10,54,B,M,Midlands,East,Platinum,50050,10
+3493261,2,63,D,F,South East,London,Silver,5000,1
+3493458,18,62,C,M,North,Yorkshire,Platinum,23000,9
+3494349,9,32,C,F,Midlands,Midlands,Gold,10000,1
+3495272,9,62,F,F,,,Gold,6000,2
+3496511,11,58,,M,South East,London,Tin,0.01,8
+3497143,6,67,D,,Scottish,C Scotland,Tin,0.01,5
+3497674,6,58,E,M,Midlands,Midlands,Platinum,20610.65,3
+3498492,5,58,B,M,South West,S West,Silver,3000,8
+3499804,13,48,F,F,South East,S & S East,Tin,0.01,8
+3500438,10,57,C,F,South East,London,Silver,3053.35,12
+3500691,17,57,D,M,South East,London,Gold,12105.32,8
+3500977,4,65,C,F,Midlands,Wales & West,Gold,6000,2
+3502015,11,,A,F,North,N East,Silver,4000,8
+3502902,8,75,C,M,South East,S & S East,Gold,6000,2
+3504220,12,34,C,U,South East,London,Tin,0.01,8
+3504891,6,74,B,M,South East,S & S East,Silver,3000,12
+3505073,6,76,A,F,South East,London,Tin,0.01,8
+3505294,6,58,B,F,South East,London,Silver,3000,2
+3505413,5,36,F,F,South East,London,Tin,0.01,5
+3505642,10,37,F,F,Midlands,Midlands,Tin,0.01,5
+3505871,13,35,D,F,Midlands,East,Tin,0.01,8
+3506126,12,,D,M,Midlands,Wales & West,Silver,3000,9
+3507300,9,43,D,F,South East,London,Silver,50.01,8
+3507440,10,44,F,M,Midlands,Midlands,Tin,0.01,8
+3508420,4,38,D,F,North,N West,Tin,0.01,8
+3508471,8,57,C,U,Midlands,Wales & West,Silver,3000,8
+3508765,13,62,E,F,South East,London,Gold,18426.67,8
+3509648,9,55,F,F,South West,S West,Platinum,24300,9
+3509915,10,46,C,M,South East,London,Silver,3120,9
+3510646,7,66,C,M,Midlands,Wales & West,Silver,1200,8
+3510808,8,56,D,F,South East,S & S East,Tin,0.01,5
+3511073,8,55,D,M,South West,S West,Silver,23.84,18
+3513653,8,53,D,M,South East,London,Tin,0.01,4
+3515192,9,,A,,South East,London,Silver,3000,9
+3516601,14,58,E,F,North,N East,Silver,100,18
+3516822,8,,,M,Midlands,Ulster,Tin,0.01,4
+3517225,8,56,E,F,South East,S & S East,Tin,0.01,8
+3517357,11,67,E,F,Scottish,Border,Gold,12620.93,11
+3517462,8,51,C,F,South West,S West,Tin,0.01,5
+3518108,10,55,C,,Midlands,East,Tin,0.01,5
+3518876,7,65,B,M,South East,S & S East,Silver,3000,8
+3519406,13,69,B,M,North,N West,Silver,5000,5
+3520498,8,57,A,M,Midlands,Midlands,Gold,17496.51,16
+3521850,11,36,C,F,South West,S West,Tin,0.01,7
+3522318,7,51,A,,North,Yorkshire,Gold,6000,3
+3522512,5,58,D,F,North,N West,Silver,1000,5
+3522709,7,65,D,F,South East,London,Gold,12000,2
+3524000,6,59,D,U,South East,London,Silver,5000,6
+3526224,8,51,E,M,North,N West,Tin,0.01,4
+3526860,7,62,C,M,Midlands,Midlands,Silver,4884.25,11
+3526917,,49,F,M,Midlands,Midlands,Tin,0.01,5
+3527271,6,70,E,M,South East,S & S East,Platinum,32000,4
+3527344,6,41,C,F,North,N East,Silver,3052.66,10
+3528006,11,48,B,M,North,N West,Gold,6000,1
+3528324,20,22,E,M,South East,S & S East,Silver,100,2
+3528537,9,74,C,F,Midlands,Midlands,Gold,6000,12
+3529312,8,46,F,F,,,Silver,50,1
+3529592,,48,F,F,South East,London,Tin,0.01,3
+3529657,9,32,A,F,North,N West,Gold,6000,2
+3529916,8,32,F,F,North,N East,Tin,0.01,5
+3530183,13,49,E,F,Midlands,Midlands,Silver,500,9
+3530264,10,28,D,U,South East,London,Gold,7000,16
+3530574,12,63,B,M,South East,S & S East,Gold,5500,13
+3531090,12,76,B,M,North,Yorkshire,Silver,364.38,9
+3531236,12,,F,U,North,N East,Silver,2000,4
+3532240,9,59,D,,Midlands,Midlands,Silver,3000,8
+3532828,10,,B,M,Midlands,Midlands,Gold,18000,6
+3533069,8,59,D,F,North,N West,Silver,3000,9
+3534618,6,56,B,U,North,N West,Gold,7305.32,9
+3534731,8,71,C,F,South East,London,Platinum,20767.52,3
+3535282,10,63,B,M,South East,London,Gold,6000,4
+3535614,4,61,F,F,North,Yorkshire,Silver,3000,1
+3535959,5,43,A,,South East,London,Silver,50,10
+3536378,11,48,C,F,South East,London,Silver,900,5
+3536890,5,58,D,,South West,S West,Tin,0.01,5
+3537102,6,57,B,,South East,London,Silver,4500,8
+3537250,16,47,A,M,North,Yorkshire,Silver,1000,5
+3538311,7,53,E,M,North,N West,Tin,0.01,4
+3538494,6,77,E,F,Midlands,East,Gold,6000,32
+3539164,7,69,E,M,Midlands,East,Platinum,25162.77,4
+3539652,12,52,B,,Scottish,C Scotland,Tin,0.01,5
+3540774,8,,D,M,North,N West,Tin,0.01,5
+3540960,,42,E,F,South East,S & S East,Silver,0.02,5
+3541304,18,48,C,M,Midlands,East,Tin,0.01,7
+3541401,8,71,E,F,North,N West,Silver,4884.25,31
+3541614,16,58,C,F,South East,S & S East,Silver,5000,9
+3542319,11,54,C,M,,,Gold,8000,1
+3542785,8,51,B,F,South East,London,Silver,3000,5
+3543773,11,54,D,F,Midlands,Wales & West,Silver,1500,8
+3544737,11,,A,F,North,N West,Gold,8400,11
+3544990,12,61,B,U,South East,S & S East,Gold,6000,1
+3545040,16,69,E,F,South East,S & S East,Silver,3000,8
+3545830,11,49,D,F,South East,London,Tin,0.01,5
+3546020,6,47,D,M,South East,London,Tin,0.01,8
+3546357,12,49,B,F,Midlands,Wales & West,Silver,600,5
+3546608,9,55,B,F,South East,London,Gold,10000,5
+3546888,7,67,D,F,Midlands,Midlands,Gold,11035.58,9
+3547736,9,61,F,M,South East,London,Silver,1000,4
+3547965,4,49,C,M,Midlands,East,Silver,900,9
+3548066,,48,F,,South East,London,Silver,600,4
+3548333,10,45,E,U,North,Yorkshire,Tin,0.01,10
+3549283,10,54,F,F,Midlands,Midlands,Silver,100.01,5
+3550206,8,72,F,F,Midlands,East,Tin,0.01,8
+3550346,14,52,F,F,Midlands,Midlands,Gold,6053.34,6
+3550427,6,65,F,F,Midlands,Midlands,Silver,3000,2
+3550583,9,70,C,F,Midlands,Midlands,Silver,3000,5
+3550710,10,40,F,F,Midlands,Midlands,Tin,0.01,5
+3550869,7,53,A,,Scottish,C Scotland,Silver,3000,7
+3551253,11,37,E,F,,,Tin,0.01,4
+3551458,5,,A,F,Midlands,Midlands,Tin,0.01,4
+3551512,3,69,C,,Scottish,C Scotland,Gold,6000,12
+3552055,5,74,D,F,North,N West,Gold,6000,2
+3552489,7,33,C,F,South East,London,Silver,1500,13
+3553019,8,58,C,F,South East,London,Tin,0.01,4
+3555135,11,47,F,,South East,London,Gold,6053.35,6
+3555933,11,53,F,F,Midlands,Wales & West,Tin,0.01,8
+3556271,8,46,B,F,South East,S & S East,Silver,3000,22
+3556344,11,50,B,,South East,London,Tin,0.01,5
+3556573,3,70,F,F,South East,London,Silver,3000,8
+3557448,14,40,D,F,South East,S & S East,Silver,100,1
+3557685,8,56,D,M,Midlands,Midlands,Silver,3000,10
+3557863,8,46,F,F,South East,S & S East,Tin,0.01,4
+3558185,8,44,D,F,South East,London,Tin,0.01,5
+3558398,24,37,B,M,South East,S & S East,Gold,7500,
+3559424,7,48,A,F,South East,London,Gold,6105.32,7
+3559491,15,71,D,F,Midlands,Midlands,Silver,1500,5
+3560147,9,32,F,F,South East,London,Silver,600,1
+3560546,7,51,D,F,South East,London,Tin,0.01,9
+3560619,9,60,D,F,Scottish,N Scot,Gold,11858.52,2
+3561216,6,52,C,F,Midlands,Midlands,Gold,8200,7
+3561275,8,48,F,M,North,Yorkshire,Tin,0.01,7
+3562573,12,74,B,M,South East,S & S East,Tin,0.01,7
+3563790,4,42,D,F,South East,London,Silver,4884.25,8
+3563901,,37,D,F,South East,London,Silver,3000.01,
+3564827,15,67,D,,Midlands,Wales & West,Silver,1000,9
+3565432,14,,F,M,Midlands,East,Silver,2000,
+3565556,5,23,C,M,North,N West,Silver,480,5
+3565742,5,,F,F,North,Yorkshire,Silver,600,5
+3566064,7,33,F,F,South East,London,Silver,2000,11
+3566110,6,50,C,U,Midlands,East,Tin,0.01,5
+3566161,4,51,C,F,South East,London,Silver,2200,14
+3566307,9,72,C,,Midlands,Midlands,Gold,12000,17
+3566412,13,72,E,,Midlands,East,Gold,11500,3
+3566552,12,60,C,,Scottish,C Scotland,Gold,8400,3
+3566811,5,20,A,F,Midlands,Midlands,Silver,1208.13,3
+3567745,9,29,D,F,South East,London,Gold,10000,3
+3567893,16,43,C,F,Midlands,Wales & West,Tin,0.01,6
+3568490,11,63,E,F,North,N West,Silver,300,9
+3568733,10,55,D,,Midlands,Midlands,Gold,12000,6
+3569373,12,61,F,F,Midlands,Midlands,Silver,1500,5
+3570118,7,78,F,,North,Yorkshire,Silver,435,5
+3570169,4,43,D,F,Midlands,Midlands,Gold,6000,8
+3570428,9,63,C,U,South East,London,Silver,1705.44,21
+3571866,10,44,A,F,,,Gold,6000,1
+3573397,10,53,D,F,South East,London,Gold,9630,10
+3574393,7,60,B,F,Midlands,Midlands,Silver,4000,1
+3575098,9,45,C,M,South East,London,Silver,2000,4
+3575365,12,40,C,F,Midlands,East,Silver,2000,4
+3575624,11,68,A,F,South East,S & S East,Gold,15000,3
+3575756,,56,A,F,South East,London,Gold,17549.12,12
+3576523,10,51,F,F,North,N West,Silver,3422.48,6
+3577449,14,57,B,M,South East,London,Silver,800,9
+3578283,8,74,B,U,Midlands,East,Gold,9000,13
+3578690,7,43,B,U,South East,London,Tin,0.01,8
+3578763,10,51,A,F,Midlands,Midlands,Tin,0.01,5
+3579115,7,31,F,F,North,Yorkshire,Silver,531.36,7
+3579530,11,24,D,F,South East,S & S East,Gold,6053.35,6
+3579921,8,45,D,F,North,Yorkshire,Tin,0.01,4
+3581047,4,46,F,M,South East,London,Silver,3000,9
+3581233,13,33,B,U,Midlands,Midlands,Tin,0.01,5
+3581411,2,61,C,U,Midlands,Wales & West,Gold,8513,4
+3581675,6,55,B,F,South East,London,Tin,0.01,5
+3581888,12,66,A,,Midlands,Midlands,Gold,6000,2
+3583031,4,47,B,,South East,London,Silver,3000,8
+3583279,10,55,F,F,South East,London,Silver,4234.11,12
+3583341,13,,C,F,Midlands,Wales & West,Silver,840,5
+3583953,12,65,C,M,North,N West,Silver,3000,8
+3584437,7,66,B,F,Scottish,C Scotland,Gold,6000,6
+3584852,20,48,F,M,Midlands,Midlands,Silver,500,9
+3584909,6,51,E,,Midlands,East,Tin,0.01,8
+3585093,9,57,E,M,South East,London,Silver,3000,1
+3585174,4,77,E,F,South East,London,Gold,6035.46,9
+3585301,,53,D,F,Midlands,Midlands,Tin,0.01,5
+3585573,11,44,A,F,South East,London,Gold,6053.35,7
